@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فتح الباري في شرح صحيح البخاري</title>
+  <meta name="description" content="الموقع الرسمي لتطبيق فتح الباري في شرح صحيح البخاري - تصفح وبحث في 83 كتاباً و4184 باباً.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar" style="max-width:1200px;">
+    <div class="nav-links">
+      <button class="btn" onclick="toggleBooksDrawer()" title="قائمة الكتب">☰ الكتب</button>
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">عن التطبيق</a>
+      <a href="privacy.html">سياسة الخصوصية</a>
+      <a href="contact.html">اتصل بنا</a>
+    </div>
+    <div class="font-controls">
+      <button class="btn" onclick="changeFont(2)" title="تكبير الخط">أ+</button>
+      <button class="btn" onclick="changeFont(-2)" title="تصغير الخط">أ-</button>
+    </div>
+  </nav>
+
+  <div class="index-container">
+    <div class="hero-header">
+      <div class="book-badge">الموسوعة الكاملة (83 كتاباً - 4184 باباً)</div>
+      <h1>فتح الباري في شرح صحيح البخاري</h1>
+      <p>تصفح وبحث في كتاب فتح الباري شرح صحيح الإمام البخاري، متاح للقراءة عبر الويب وتطبيق الأندرويد.</p>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" class="search-input" placeholder="ابحث في عناوين الأبواب والكتب (مثلاً: الوحي، الصلاة، التوحيد)..." oninput="doSearch(this.value)">
+      <div id="searchResults" class="search-results"></div>
+    </div>
+
+    <div class="books-grid">
+      <a class="book-card" href="book_1.html">
+  <div>
+    <span class="card-num">كتاب 1</span>
+    <div class="card-title">كتاب بدء الوحي</div>
+  </div>
+  <div class="card-meta">8 باباً</div>
+</a><a class="book-card" href="book_2.html">
+  <div>
+    <span class="card-num">كتاب 2</span>
+    <div class="card-title">كتاب الْإِيمَانِ</div>
+  </div>
+  <div class="card-meta">46 باباً</div>
+</a><a class="book-card" href="book_3.html">
+  <div>
+    <span class="card-num">كتاب 3</span>
+    <div class="card-title">كتاب العلم</div>
+  </div>
+  <div class="card-meta">53 باباً</div>
+</a><a class="book-card" href="book_4.html">
+  <div>
+    <span class="card-num">كتاب 4</span>
+    <div class="card-title">كتاب الوضوء</div>
+  </div>
+  <div class="card-meta">72 باباً</div>
+</a><a class="book-card" href="book_5.html">
+  <div>
+    <span class="card-num">كتاب 5</span>
+    <div class="card-title">كتاب الْغُسْلِ</div>
+  </div>
+  <div class="card-meta">29 باباً</div>
+</a><a class="book-card" href="book_6.html">
+  <div>
+    <span class="card-num">كتاب 6</span>
+    <div class="card-title">كتاب الْحَيْضِ</div>
+  </div>
+  <div class="card-meta">29 باباً</div>
+</a><a class="book-card" href="book_7.html">
+  <div>
+    <span class="card-num">كتاب 7</span>
+    <div class="card-title">كتاب التَّيَمُّمِ</div>
+  </div>
+  <div class="card-meta">10 باباً</div>
+</a><a class="book-card" href="book_8.html">
+  <div>
+    <span class="card-num">كتاب 8</span>
+    <div class="card-title">كتاب الصَّلَاةِ</div>
+  </div>
+  <div class="card-meta">107 باباً</div>
+</a><a class="book-card" href="book_9.html">
+  <div>
+    <span class="card-num">كتاب 9</span>
+    <div class="card-title">كتاب مواقيت الصلاة</div>
+  </div>
+  <div class="card-meta">41 باباً</div>
+</a><a class="book-card" href="book_10.html">
+  <div>
+    <span class="card-num">كتاب 10</span>
+    <div class="card-title">كتاب الْأَذَانِ</div>
+  </div>
+  <div class="card-meta">29 باباً</div>
+</a><a class="book-card" href="book_11.html">
+  <div>
+    <span class="card-num">كتاب 11</span>
+    <div class="card-title">أَبْوَابُ صَلَاةِ الْجَمَاعَةِ وَالْإِمَامَةِ</div>
+  </div>
+  <div class="card-meta">138 باباً</div>
+</a><a class="book-card" href="book_12.html">
+  <div>
+    <span class="card-num">كتاب 12</span>
+    <div class="card-title">كتاب الْجُمُعَةِ</div>
+  </div>
+  <div class="card-meta">37 باباً</div>
+</a><a class="book-card" href="book_13.html">
+  <div>
+    <span class="card-num">كتاب 13</span>
+    <div class="card-title">أبْوَابُ صَلَاةِ الْخَوْفِ</div>
+  </div>
+  <div class="card-meta">123 باباً</div>
+</a><a class="book-card" href="book_14.html">
+  <div>
+    <span class="card-num">كتاب 14</span>
+    <div class="card-title">كتاب التهجد</div>
+  </div>
+  <div class="card-meta">70 باباً</div>
+</a><a class="book-card" href="book_15.html">
+  <div>
+    <span class="card-num">كتاب 15</span>
+    <div class="card-title">كتاب الجنائز</div>
+  </div>
+  <div class="card-meta">98 باباً</div>
+</a><a class="book-card" href="book_16.html">
+  <div>
+    <span class="card-num">كتاب 16</span>
+    <div class="card-title">كتاب الزكاة</div>
+  </div>
+  <div class="card-meta">79 باباً</div>
+</a><a class="book-card" href="book_17.html">
+  <div>
+    <span class="card-num">كتاب 17</span>
+    <div class="card-title">كتاب الحج</div>
+  </div>
+  <div class="card-meta">171 باباً</div>
+</a><a class="book-card" href="book_18.html">
+  <div>
+    <span class="card-num">كتاب 18</span>
+    <div class="card-title">أَبْوَابُ الْمُحْصَرِ وَجَزَاءِ الصَّيْدِ</div>
+  </div>
+  <div class="card-meta">51 باباً</div>
+</a><a class="book-card" href="book_19.html">
+  <div>
+    <span class="card-num">كتاب 19</span>
+    <div class="card-title">كتاب الصَّوْمِ</div>
+  </div>
+  <div class="card-meta">70 باباً</div>
+</a><a class="book-card" href="book_20.html">
+  <div>
+    <span class="card-num">كتاب 20</span>
+    <div class="card-title">كتاب صَلَاةِ التَّرَاوِيحِ</div>
+  </div>
+  <div class="card-meta">7 باباً</div>
+</a><a class="book-card" href="book_21.html">
+  <div>
+    <span class="card-num">كتاب 21</span>
+    <div class="card-title">كتاب الاعتكاف</div>
+  </div>
+  <div class="card-meta">19 باباً</div>
+</a><a class="book-card" href="book_22.html">
+  <div>
+    <span class="card-num">كتاب 22</span>
+    <div class="card-title">كتاب الْبُيُوعِ</div>
+  </div>
+  <div class="card-meta">114 باباً</div>
+</a><a class="book-card" href="book_23.html">
+  <div>
+    <span class="card-num">كتاب 23</span>
+    <div class="card-title">كتاب السلم</div>
+  </div>
+  <div class="card-meta">8 باباً</div>
+</a><a class="book-card" href="book_24.html">
+  <div>
+    <span class="card-num">كتاب 24</span>
+    <div class="card-title">كتاب الشُّفْعَةِ</div>
+  </div>
+  <div class="card-meta">4 باباً</div>
+</a><a class="book-card" href="book_25.html">
+  <div>
+    <span class="card-num">كتاب 25</span>
+    <div class="card-title">كتاب الْإِجَارَةِ</div>
+  </div>
+  <div class="card-meta">23 باباً</div>
+</a><a class="book-card" href="book_26.html">
+  <div>
+    <span class="card-num">كتاب 26</span>
+    <div class="card-title">كتاب الْحَوَالَاتِ</div>
+  </div>
+  <div class="card-meta">8 باباً</div>
+</a><a class="book-card" href="book_27.html">
+  <div>
+    <span class="card-num">كتاب 27</span>
+    <div class="card-title">كتاب الوكالة</div>
+  </div>
+  <div class="card-meta">16 باباً</div>
+</a><a class="book-card" href="book_28.html">
+  <div>
+    <span class="card-num">كتاب 28</span>
+    <div class="card-title">كتاب المزارعة</div>
+  </div>
+  <div class="card-meta">21 باباً</div>
+</a><a class="book-card" href="book_29.html">
+  <div>
+    <span class="card-num">كتاب 29</span>
+    <div class="card-title">كتاب المساقاة</div>
+  </div>
+  <div class="card-meta">18 باباً</div>
+</a><a class="book-card" href="book_30.html">
+  <div>
+    <span class="card-num">كتاب 30</span>
+    <div class="card-title">كتاب فِي الِاسْتِقْرَاضِ وَأَدَاءِ الدُّيُونِ وَالْحَجْرِ وَالتَّفْلِيسِ</div>
+  </div>
+  <div class="card-meta">21 باباً</div>
+</a><a class="book-card" href="book_31.html">
+  <div>
+    <span class="card-num">كتاب 31</span>
+    <div class="card-title">كتاب الخصومات</div>
+  </div>
+  <div class="card-meta">9 باباً</div>
+</a><a class="book-card" href="book_32.html">
+  <div>
+    <span class="card-num">كتاب 32</span>
+    <div class="card-title">كتاب فِي اللُّقَطَةِ</div>
+  </div>
+  <div class="card-meta">12 باباً</div>
+</a><a class="book-card" href="book_33.html">
+  <div>
+    <span class="card-num">كتاب 33</span>
+    <div class="card-title">كتاب الْمَظَالِمِ وَالْغَصْبِ</div>
+  </div>
+  <div class="card-meta">36 باباً</div>
+</a><a class="book-card" href="book_34.html">
+  <div>
+    <span class="card-num">كتاب 34</span>
+    <div class="card-title">كتاب الشَّرِكَةِ</div>
+  </div>
+  <div class="card-meta">17 باباً</div>
+</a><a class="book-card" href="book_35.html">
+  <div>
+    <span class="card-num">كتاب 35</span>
+    <div class="card-title">كتاب في الرهن</div>
+  </div>
+  <div class="card-meta">6 باباً</div>
+</a><a class="book-card" href="book_36.html">
+  <div>
+    <span class="card-num">كتاب 36</span>
+    <div class="card-title">كتاب الْعِتْقِ</div>
+  </div>
+  <div class="card-meta">26 باباً</div>
+</a><a class="book-card" href="book_37.html">
+  <div>
+    <span class="card-num">كتاب 37</span>
+    <div class="card-title">كتاب الْهِبَةِ وَفَضْلِهَا وَالتَّحْرِيضِ عَلَيْهَا</div>
+  </div>
+  <div class="card-meta">37 باباً</div>
+</a><a class="book-card" href="book_38.html">
+  <div>
+    <span class="card-num">كتاب 38</span>
+    <div class="card-title">كتاب الشَّهَادَاتِ</div>
+  </div>
+  <div class="card-meta">31 باباً</div>
+</a><a class="book-card" href="book_39.html">
+  <div>
+    <span class="card-num">كتاب 39</span>
+    <div class="card-title">كتاب الصُّلْحِ</div>
+  </div>
+  <div class="card-meta">15 باباً</div>
+</a><a class="book-card" href="book_40.html">
+  <div>
+    <span class="card-num">كتاب 40</span>
+    <div class="card-title">كتاب الشروط</div>
+  </div>
+  <div class="card-meta">24 باباً</div>
+</a><a class="book-card" href="book_41.html">
+  <div>
+    <span class="card-num">كتاب 41</span>
+    <div class="card-title">كتاب الْوَصَايَا</div>
+  </div>
+  <div class="card-meta">37 باباً</div>
+</a><a class="book-card" href="book_42.html">
+  <div>
+    <span class="card-num">كتاب 42</span>
+    <div class="card-title">كتاب الْجِهَادِ وَالسِّيَرِ</div>
+  </div>
+  <div class="card-meta">198 باباً</div>
+</a><a class="book-card" href="book_43.html">
+  <div>
+    <span class="card-num">كتاب 43</span>
+    <div class="card-title">كتاب فَرْضِ الْخُمُسِ</div>
+  </div>
+  <div class="card-meta">22 باباً</div>
+</a><a class="book-card" href="book_44.html">
+  <div>
+    <span class="card-num">كتاب 44</span>
+    <div class="card-title">كتاب الجزية</div>
+  </div>
+  <div class="card-meta">22 باباً</div>
+</a><a class="book-card" href="book_45.html">
+  <div>
+    <span class="card-num">كتاب 45</span>
+    <div class="card-title">كتاب بَدْءِ الْخَلْقِ</div>
+  </div>
+  <div class="card-meta">18 باباً</div>
+</a><a class="book-card" href="book_46.html">
+  <div>
+    <span class="card-num">كتاب 46</span>
+    <div class="card-title">كتاب أَحَادِيثِ الْأَنْبِيَاءِ</div>
+  </div>
+  <div class="card-meta">61 باباً</div>
+</a><a class="book-card" href="book_47.html">
+  <div>
+    <span class="card-num">كتاب 47</span>
+    <div class="card-title">كتاب الْمَنَاقِبِ</div>
+  </div>
+  <div class="card-meta">41 باباً</div>
+</a><a class="book-card" href="book_48.html">
+  <div>
+    <span class="card-num">كتاب 48</span>
+    <div class="card-title">بقية كِتَاب الْمَنَاقِبِ</div>
+  </div>
+  <div class="card-meta">102 باباً</div>
+</a><a class="book-card" href="book_49.html">
+  <div>
+    <span class="card-num">كتاب 49</span>
+    <div class="card-title">كتاب الْمَغَازِي</div>
+  </div>
+  <div class="card-meta">71 باباً</div>
+</a><a class="book-card" href="book_50.html">
+  <div>
+    <span class="card-num">كتاب 50</span>
+    <div class="card-title">بقية كِتَاب الْمَغَازِي</div>
+  </div>
+  <div class="card-meta">52 باباً</div>
+</a><a class="book-card" href="book_51.html">
+  <div>
+    <span class="card-num">كتاب 51</span>
+    <div class="card-title">كتاب تَفْسِيرِ الْقُرْآنِ</div>
+  </div>
+  <div class="card-meta">483 باباً</div>
+</a><a class="book-card" href="book_52.html">
+  <div>
+    <span class="card-num">كتاب 52</span>
+    <div class="card-title">كتاب فَضَائِلِ الْقُرْآنِ</div>
+  </div>
+  <div class="card-meta">39 باباً</div>
+</a><a class="book-card" href="book_53.html">
+  <div>
+    <span class="card-num">كتاب 53</span>
+    <div class="card-title">كتاب النِّكَاحِ</div>
+  </div>
+  <div class="card-meta">126 باباً</div>
+</a><a class="book-card" href="book_54.html">
+  <div>
+    <span class="card-num">كتاب 54</span>
+    <div class="card-title">كتاب الطَّلَاقِ</div>
+  </div>
+  <div class="card-meta">53 باباً</div>
+</a><a class="book-card" href="book_55.html">
+  <div>
+    <span class="card-num">كتاب 55</span>
+    <div class="card-title">كتاب النَّفَقَاتِ</div>
+  </div>
+  <div class="card-meta">17 باباً</div>
+</a><a class="book-card" href="book_56.html">
+  <div>
+    <span class="card-num">كتاب 56</span>
+    <div class="card-title">كتاب الأطعمة</div>
+  </div>
+  <div class="card-meta">58 باباً</div>
+</a><a class="book-card" href="book_57.html">
+  <div>
+    <span class="card-num">كتاب 57</span>
+    <div class="card-title">كتاب الْعَقِيقَةِ</div>
+  </div>
+  <div class="card-meta">5 باباً</div>
+</a><a class="book-card" href="book_58.html">
+  <div>
+    <span class="card-num">كتاب 58</span>
+    <div class="card-title">كتاب الذَّبَائِحِ وَالصَّيْدِ</div>
+  </div>
+  <div class="card-meta">39 باباً</div>
+</a><a class="book-card" href="book_59.html">
+  <div>
+    <span class="card-num">كتاب 59</span>
+    <div class="card-title">كتاب الأضاحي</div>
+  </div>
+  <div class="card-meta">16 باباً</div>
+</a><a class="book-card" href="book_60.html">
+  <div>
+    <span class="card-num">كتاب 60</span>
+    <div class="card-title">كتاب الأشربة</div>
+  </div>
+  <div class="card-meta">31 باباً</div>
+</a><a class="book-card" href="book_61.html">
+  <div>
+    <span class="card-num">كتاب 61</span>
+    <div class="card-title">كتاب الْمَرْضَى</div>
+  </div>
+  <div class="card-meta">23 باباً</div>
+</a><a class="book-card" href="book_62.html">
+  <div>
+    <span class="card-num">كتاب 62</span>
+    <div class="card-title">كتاب الطِّبِّ</div>
+  </div>
+  <div class="card-meta">60 باباً</div>
+</a><a class="book-card" href="book_63.html">
+  <div>
+    <span class="card-num">كتاب 63</span>
+    <div class="card-title">كتاب اللباس</div>
+  </div>
+  <div class="card-meta">104 باباً</div>
+</a><a class="book-card" href="book_64.html">
+  <div>
+    <span class="card-num">كتاب 64</span>
+    <div class="card-title">كتاب الْأَدَبِ</div>
+  </div>
+  <div class="card-meta">129 باباً</div>
+</a><a class="book-card" href="book_65.html">
+  <div>
+    <span class="card-num">كتاب 65</span>
+    <div class="card-title">كتاب الِاسْتِئْذَانِ</div>
+  </div>
+  <div class="card-meta">54 باباً</div>
+</a><a class="book-card" href="book_66.html">
+  <div>
+    <span class="card-num">كتاب 66</span>
+    <div class="card-title">كتاب الدَّعَوَاتِ</div>
+  </div>
+  <div class="card-meta">73 باباً</div>
+</a><a class="book-card" href="book_67.html">
+  <div>
+    <span class="card-num">كتاب 67</span>
+    <div class="card-title">كتاب الرِّقَاقِ</div>
+  </div>
+  <div class="card-meta">65 باباً</div>
+</a><a class="book-card" href="book_68.html">
+  <div>
+    <span class="card-num">كتاب 68</span>
+    <div class="card-title">كتاب الْقَدَرِ</div>
+  </div>
+  <div class="card-meta">18 باباً</div>
+</a><a class="book-card" href="book_69.html">
+  <div>
+    <span class="card-num">كتاب 69</span>
+    <div class="card-title">كتاب الْأَيْمَانِ وَالنُّذُورِ</div>
+  </div>
+  <div class="card-meta">34 باباً</div>
+</a><a class="book-card" href="book_70.html">
+  <div>
+    <span class="card-num">كتاب 70</span>
+    <div class="card-title">كتاب كَفَّارَاتِ الْأَيْمَانِ</div>
+  </div>
+  <div class="card-meta">11 باباً</div>
+</a><a class="book-card" href="book_71.html">
+  <div>
+    <span class="card-num">كتاب 71</span>
+    <div class="card-title">كتاب الْفَرَائِضِ</div>
+  </div>
+  <div class="card-meta">32 باباً</div>
+</a><a class="book-card" href="book_72.html">
+  <div>
+    <span class="card-num">كتاب 72</span>
+    <div class="card-title">كتاب الْحُدُودِ</div>
+  </div>
+  <div class="card-meta">50 باباً</div>
+</a><a class="book-card" href="book_73.html">
+  <div>
+    <span class="card-num">كتاب 73</span>
+    <div class="card-title">كتاب الدِّيَاتِ</div>
+  </div>
+  <div class="card-meta">34 باباً</div>
+</a><a class="book-card" href="book_74.html">
+  <div>
+    <span class="card-num">كتاب 74</span>
+    <div class="card-title">كتاب اسْتِتَابَةِ الْمُرْتَدِّينَ وَالْمُعَانِدِينَ وَقِتَالِهِمْ</div>
+  </div>
+  <div class="card-meta">11 باباً</div>
+</a><a class="book-card" href="book_75.html">
+  <div>
+    <span class="card-num">كتاب 75</span>
+    <div class="card-title">كتاب الْإِكْرَاهِ</div>
+  </div>
+  <div class="card-meta">9 باباً</div>
+</a><a class="book-card" href="book_76.html">
+  <div>
+    <span class="card-num">كتاب 76</span>
+    <div class="card-title">كتاب الْحِيَلِ</div>
+  </div>
+  <div class="card-meta">15 باباً</div>
+</a><a class="book-card" href="book_77.html">
+  <div>
+    <span class="card-num">كتاب 77</span>
+    <div class="card-title">كتاب التعبير</div>
+  </div>
+  <div class="card-meta">48 باباً</div>
+</a><a class="book-card" href="book_78.html">
+  <div>
+    <span class="card-num">كتاب 78</span>
+    <div class="card-title">كتاب الْفِتَنِ</div>
+  </div>
+  <div class="card-meta">30 باباً</div>
+</a><a class="book-card" href="book_79.html">
+  <div>
+    <span class="card-num">كتاب 79</span>
+    <div class="card-title">كتاب الْأَحْكَامِ</div>
+  </div>
+  <div class="card-meta">54 باباً</div>
+</a><a class="book-card" href="book_80.html">
+  <div>
+    <span class="card-num">كتاب 80</span>
+    <div class="card-title">كتاب التَّمَنِّي</div>
+  </div>
+  <div class="card-meta">10 باباً</div>
+</a><a class="book-card" href="book_81.html">
+  <div>
+    <span class="card-num">كتاب 81</span>
+    <div class="card-title">كتاب الآحاد</div>
+  </div>
+  <div class="card-meta">6 باباً</div>
+</a><a class="book-card" href="book_82.html">
+  <div>
+    <span class="card-num">كتاب 82</span>
+    <div class="card-title">كتاب الِاعْتِصَامِ بِالْكِتَابِ وَالسُّنَّةِ</div>
+  </div>
+  <div class="card-meta">30 باباً</div>
+</a><a class="book-card" href="book_83.html">
+  <div>
+    <span class="card-num">كتاب 83</span>
+    <div class="card-title">كتاب التَّوْحِيدِ</div>
+  </div>
+  <div class="card-meta">60 باباً</div>
+</a>
+    </div>
+  </div>
+
+  <footer class="footer" style="max-width:1200px;">
+    <div>فتح الباري في شرح صحيح البخاري</div>
+    <div>
+      <a href="index.html">الرئيسية</a> |
+      <a href="about.html">عن التطبيق</a> |
+      <a href="privacy.html">سياسة الخصوصية</a> |
+      <a href="contact.html">اتصل بنا</a>
+    </div>
+  </footer>
+
+  <script src="search_index.js"></script>
+  <script>
+    function changeFont(delta) {
+      const body = document.body;
+      const current = parseFloat(getComputedStyle(body).fontSize) || 19;
+      const next = Math.min(30, Math.max(14, current + delta));
+      body.style.fontSize = next + 'px';
+      localStorage.setItem('fath_font_size', next);
+    }
+    (function() {
+      const saved = localStorage.getItem('fath_font_size');
+      if (saved) document.body.style.fontSize = saved + 'px';
+    })();
+
+    function doSearch(q) {
+      const box = document.getElementById('searchResults');
+      q = q.trim();
+      if (q.length < 2) {
+        box.style.display = 'none';
+        box.innerHTML = '';
+        return;
+      }
+      const searchData = window.SEARCH_INDEX || [];
+      const matches = searchData.filter(item => item.t.includes(q) || item.k.includes(q)).slice(0, 40);
+      if (matches.length === 0) {
+        box.innerHTML = '<div style="padding:12px;">لا توجد نتائج مطابقة</div>';
+      } else {
+        box.innerHTML = matches.map(m =>
+          `<a href="book_${m.s}.html#bab-${m.b}"><strong>${m.t}</strong> <span style="color:var(--muted);font-size:13px;">(${m.k})</span></a>`
+        ).join('');
+      }
+      box.style.display = 'block';
+    }
+  </script>
+  <script src="books_drawer.js"></script>
+</body>
+</html>
